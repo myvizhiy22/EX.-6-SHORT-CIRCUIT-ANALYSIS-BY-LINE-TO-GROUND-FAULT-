@@ -30,7 +30,11 @@ neglected.
 8. Stop the execution
 
 # CIRCUIT DIAGRAM:
+<img width="610" height="482" alt="Screenshot 2026-12-12 225813" src="https://github.com/user-attachments/assets/20ce8fd1-2d2b-4060-b8e5-82d7b8ac49df" />
+
 # OUTPUT:
+<img width="988" height="750" alt="Screenshot 2026-12-12 230437" src="https://github.com/user-attachments/assets/8e1fc28e-fe5d-4f2e-8546-0d2c177c998d" />
+
 # RESULT: 
 Thus short circuit analysis by line to ground fault is performed in etap software and the output is verified
 
